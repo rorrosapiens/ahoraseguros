@@ -57,6 +57,7 @@
 - [x] Animaciones suaves y performantes
 
 ## Publicación
+- [x] Guardar checkpoint del proyecto
 - [ ] Crear repositorio en GitHub
 - [ ] Configurar GitHub Pages o deployment
 - [ ] Documentación de deployment
